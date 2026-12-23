@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FitFuture 개인정보처리방침</title>
+<meta name="description" content="FitFuture는 회원가입이 없고, 운동 기록을 서버로 전송하지 않으며, 모든 기록을 사용자 기기 안에만 저장합니다.">
+<meta name="color-scheme" content="light">
+<style>
+  :root{
+    --bg:#F6F8F3; --card:#FFFFFF; --ink:#16211A; --muted:#5C6B5E; --line:#E1E7DB;
+    --lime:#8FD43A; --deep:#20401C; --deep2:#2E5A26; --soft:#F0F6E8;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:'Pretendard','Apple SD Gothic Neo','Malgun Gothic',-apple-system,BlinkMacSystemFont,'Noto Sans KR',system-ui,sans-serif;
+    line-height:1.75;font-size:16px;letter-spacing:-.01em;
+  }
+  .wrap{max-width:820px;margin:0 auto;padding:0 22px 72px}
+  header.top{
+    background:
+      radial-gradient(120% 140% at 88% -20%, rgba(190,242,100,.28), transparent 62%),
+      linear-gradient(160deg,#0C100C 0%,#101711 100%);
+    color:#F2F6EA;padding:44px 0 40px;margin-bottom:34px;
+    border-bottom:1px solid rgba(190,242,100,.18);
+  }
+  header.top .wrap{padding-bottom:0}
+  .brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:-.02em;font-size:17px}
+  .mark{
+    width:34px;height:34px;border-radius:10px;background:#BEF264;display:grid;place-items:center;flex:0 0 auto;
+  }
+  .mark svg{width:21px;height:21px;stroke:#16210F;stroke-width:2.6;fill:none;stroke-linecap:round}
+  h1{font-size:clamp(26px,5vw,36px);line-height:1.25;margin:22px 0 10px;letter-spacing:-.035em}
+  .meta{color:#A9B8A3;font-size:14px;margin:0}
+  .meta b{color:#DCEAD2;font-weight:700}
+  main{display:block}
+  section{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px 24px 20px;margin:0 0 16px}
+  h2{font-size:19px;margin:0 0 12px;letter-spacing:-.03em;display:flex;gap:10px;align-items:baseline}
+  h2 span.n{color:var(--deep2);font-variant-numeric:tabular-nums;font-weight:900;font-size:15px}
+  h3{font-size:16px;margin:20px 0 8px;letter-spacing:-.02em}
+  p{margin:0 0 12px}
+  p:last-child{margin-bottom:0}
+  ul,ol{margin:0 0 12px;padding-left:20px}
+  li{margin:5px 0}
+  .lead{background:var(--soft);border:1px solid #D8E8C6;border-radius:18px;padding:22px 24px;margin:0 0 16px}
+  .lead h2{margin-bottom:10px}
+  .lead ul{margin-bottom:0}
+  .lead li::marker{color:var(--deep2)}
+  table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:14.5px}
+  th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+  th{background:#F2F6EC;font-weight:800;color:#23331F;white-space:nowrap}
+  td code,code{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;font-size:13px;background:#F1F5EC;border:1px solid #E3EADB;border-radius:6px;padding:1px 6px;word-break:break-all}
+  .box-note{border-left:3px solid var(--lime);background:#FAFCF6;padding:12px 16px;border-radius:0 12px 12px 0;color:#3D4C3D;font-size:14.5px;margin:0 0 12px}
+  .tag{display:inline-block;font-size:12px;font-weight:800;color:var(--deep2);background:#EAF4DC;border:1px solid #D5E7BE;border-radius:999px;padding:3px 10px;margin-left:6px;vertical-align:2px}
+  .contact{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;font-size:15px}
+  .contact a{color:var(--deep2);font-weight:800;text-decoration:none;border-bottom:2px solid #CDE3B4;padding-bottom:1px;word-break:break-all}
+  .contact a:hover{border-color:var(--deep2)}
+  .draft{border:1px dashed #C9A227;background:#FFF9E6;border-radius:10px;padding:10px 14px;font-size:13.5px;color:#6B5410;margin:12px 0 0}
+  footer{color:var(--muted);font-size:13.5px;text-align:center;margin-top:28px;line-height:1.8}
+  footer b{color:#43523F}
+  a{color:var(--deep2)}
+  .toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+  .toc a{font-size:13px;font-weight:700;color:#3C5138;background:#FFFFFF;border:1px solid var(--line);border-radius:999px;padding:6px 12px;text-decoration:none}
+  .toc a:hover{border-color:#BFD9A4;background:#FAFDF6}
+  @media (max-width:600px){
+    body{font-size:15.5px}
+    section{padding:20px 17px 16px;border-radius:15px}
+    .lead{padding:18px 17px}
+    header.top{padding:34px 0 30px;margin-bottom:26px}
+    table,thead,tbody,tr,th,td{display:block;width:100%}
+    table{border:0;margin:10px 0 14px}
+    thead{display:none}
+    tr{border:1px solid var(--line);border-radius:12px;padding:12px 13px;margin:0 0 10px;background:#FBFCF9}
+    td{border:0;padding:0;margin:0 0 8px;font-size:14px}
+    td:last-child{margin-bottom:0}
+    td:before{content:attr(data-label);display:block;font-size:11.5px;font-weight:900;letter-spacing:.02em;color:#4C7340;margin-bottom:2px}
+    td code{font-size:12px;white-space:nowrap}
+  }
+  @media print{
+    body{background:#fff}
+    header.top{background:#fff;color:#000;border-bottom:1px solid #ccc}
+    .brand,.meta{color:#000}
+    section{border:1px solid #ddd;break-inside:avoid}
+    .toc,.draft{display:none}
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M3.5 9.5v5M6.5 7v10M17.5 7v10M20.5 9.5v5M6.5 12h11"/></svg>
+      </span>
+      FitFuture
+    </div>
+    <h1>개인정보처리방침</h1>
+    <p class="meta">시행일 <b>2026년 12월 22일</b> · 버전 <b>v1.0 (앱 v1.0.0 기준)</b></p>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <nav class="toc" aria-label="목차">
+    <a href="#s1">한눈에 보기</a>
+    <a href="#s2">적용 범위</a>
+    <a href="#s3">수집하지 않는 정보</a>
+    <a href="#s4">기기에 저장되는 정보</a>
+    <a href="#s5">외부 전송</a>
+    <a href="#s6">제3자 제공</a>
+    <a href="#s7">권한</a>
+    <a href="#s8">이용자의 권리</a>
+    <a href="#s9">보관과 파기</a>
+    <a href="#s10">아동</a>
+    <a href="#s11">안전성</a>
+    <a href="#s12">변경</a>
+    <a href="#s13">문의</a>
+  </nav>
+
+  <div class="lead" id="s1">
+    <h2><span class="n">요약</span>한눈에 보기</h2>
+    <ul>
+      <li><b>회원가입이 없습니다.</b> 이름·이메일·전화번호를 받지 않습니다.</li>
+      <li><b>운동 기록은 서버로 보내지 않습니다.</b> FitFuture는 사용자의 기기 안에서만 동작합니다.</li>
+      <li><b>수집·공유하는 개인정보가 없습니다.</b> 광고·분석·크래시 수집 도구를 넣지 않았습니다.</li>
+      <li><b>기록은 언제든 직접 지울 수 있습니다.</b> 앱 설정에서 전체 삭제하거나 JSON 파일로 내려받을 수 있습니다.</li>
+      <li><b>결제 정보를 받지 않습니다.</b> 프로 패스는 아직 출시 전이며, 앱 안에서 실제 결제가 이루어지지 않습니다.</li>
+    </ul>
+  </div>
+
+  <section id="s2">
+    <h2><span class="n">01</span>적용 범위</h2>
+    <p>이 방침은 모바일 앱 <b>FitFuture</b>(이하 "앱")에 적용됩니다. 앱은 운동 기록과 아바타 성장을 보여 주는 피트니스 게임으로, 기록은 이용자의 기기 안에서만 처리됩니다.</p>
+    <p>앱을 설치하거나 사용함으로써 이 방침의 내용에 동의한 것으로 봅니다. 동의하지 않으실 경우 앱 사용을 중단하고 앱을 삭제하실 수 있습니다.</p>
+  </section>
+
+  <section id="s3">
+    <h2><span class="n">02</span>수집하지 않는 정보</h2>
+    <p>앱은 다음 정보를 <b>수집하지 않습니다</b>. 서버가 없으므로 수집할 통로 자체가 없습니다.</p>
+    <ul>
+      <li>이름, 이메일 주소, 전화번호, 주소, 생년월일 등 신원 정보</li>
+      <li>계정 비밀번호, 소셜 로그인 토큰</li>
+      <li>위치 정보(정확·대략 모두), 기기 식별자, 광고 ID</li>
+      <li>연락처, 통화·문자 기록, 캘린더</li>
+      <li>사진, 동영상, 마이크·카메라 입력</li>
+      <li>앱 사용 기록, 검색 기록, 진단·크래시 로그</li>
+      <li>결제 수단 정보</li>
+    </ul>
+    <p>앱은 계정이나 로그인 없이 바로 시작하며, 외부 계정에 접근하지 않습니다.</p>
+  </section>
+
+  <section id="s4">
+    <h2><span class="n">03</span>기기에 저장되는 정보</h2>
+    <p>앱은 원활한 사용을 위해 아래 정보를 이용자의 기기 저장소(브라우저·웹뷰의 <code>localStorage</code>)에 저장합니다. 이 정보는 기기 밖으로 나가지 않습니다. 아래 표는 앱 v1.0.0이 실제로 저장하는 항목 전부입니다.</p>
+    <table>
+      <thead>
+        <tr><th>저장 항목</th><th>저장 위치(키)</th><th>내용</th><th>목적</th></tr>
+      </thead>
+      <tbody>
+        <tr><td data-label="저장 항목">운동 프로필·기본 체형</td><td data-label="저장 위치(키)"><code>fitfuture_profile</code></td><td data-label="내용">목표, 운동 경력, 주당 운동 횟수, 1회 운동 시간, 이용 장소·기구, 집중 부위, 피해야 할 동작, 직접 적은 주의사항 메모, 아바타 성별, 키·몸무게·체형 타입, 설정 완료 여부, 처음 만든 시각</td><td data-label="목적">루틴 추천, 아바타 시작 체형 안내</td></tr>
+        <tr><td data-label="저장 항목">운동 기록</td><td data-label="저장 위치(키)"><code>fitfuture_sessions</code></td><td data-label="내용">날짜·시작 시각, 운동 시간, 제목, 종목, 세트별 무게·횟수·시간·밴드 강도·난이도·완료 여부, 48시간 회복 계산용 완료 시각·성장 반영 예정 시각, 예시 기록 여부</td><td data-label="목적">XP·성장 계산, 통계</td></tr>
+        <tr><td data-label="저장 항목">진행 중 운동</td><td data-label="저장 위치(키)"><code>fitfuture_draft</code></td><td data-label="내용">완료하지 않은 운동의 종목, 세트별 입력값, 경과 시간, 마지막 수정 시각</td><td data-label="목적">이어서 하기</td></tr>
+        <tr><td data-label="저장 항목">오늘 체크인</td><td data-label="저장 위치(키)"><code>fitfuture_checkin</code></td><td data-label="내용">날짜, 오늘 컨디션, 장소, 운동 부위, 추천·직접 선택 모드, 루틴 종목·세트·횟수·무게, 제목·이유, 저장 시각</td><td data-label="목적">오늘의 루틴</td></tr>
+        <tr><td data-label="저장 항목">아바타 설정</td><td data-label="저장 위치(키)"><code>fitfuture_avatar_pref</code></td><td data-label="내용">아바타 성별, 3단계 체험 여부, 체형 타입</td><td data-label="목적">아바타 표시</td></tr>
+        <tr><td data-label="저장 항목">성장 알림 확인</td><td data-label="저장 위치(키)"><code>fitfuture_growth_seen</code></td><td data-label="내용">이미 안내한 48시간 성장 알림의 운동 기록 id 목록</td><td data-label="목적">중복 알림 방지</td></tr>
+        <tr><td data-label="저장 항목">휴식 시간</td><td data-label="저장 위치(키)"><code>fitfuture_rest_sec</code></td><td data-label="내용">휴식 타이머 기본값(초)</td><td data-label="목적">설정 유지</td></tr>
+        <tr><td data-label="저장 항목">코치 조정</td><td data-label="저장 위치(키)"><code>fitfuture_coach_override</code></td><td data-label="내용">코치 대화로 바꾼 루틴의 제목, 이유, 종목, 적용 시각</td><td data-label="목적">다음 추천에 반영</td></tr>
+        <tr><td data-label="저장 항목">예시 기록 여부</td><td data-label="저장 위치(키)"><code>fitfuture_demo_loaded</code></td><td data-label="내용">예시 기록을 불러왔는지 여부</td><td data-label="목적">화면 표시</td></tr>
+      </tbody>
+    </table>
+    <div class="box-note">
+      키·몸무게·체형 타입은 아바타가 어느 체형에서 시작할지 정하는 데에만 쓰이며, 실제 근육량·체지방률을 측정하지 않습니다. 주의사항 메모처럼 직접 입력하는 칸에는 건강 관련 내용이 들어갈 수 있습니다. 그 내용 역시 기기 안에만 저장되며, 앱은 이를 외부로 전송하거나 분석하지 않습니다.
+    </div>
+    <div class="box-note">
+      앱을 닫으면 사라지는 임시 저장소(<code>sessionStorage</code>)에는 진행 중 운동 초안 사본(<code>fitfuture_draft</code>)과 오늘의 체크인 안내를 닫았는지 여부(<code>ff_checkin_dismissed</code>, 날짜만)를 임시로 둡니다. 이전 버전에서 표시용으로 저장한 <code>fitfuture_account</code> 값이 기기에 남아 있을 수 있으나, 현재 버전은 이 값을 읽거나 새로 저장하지 않으며 앱을 삭제하면 함께 지워집니다.
+    </div>
+    <h3>내보내기 파일</h3>
+    <p>이용자가 앱 설정에서 "기록 내보내기"를 선택하면 운동 기록과 프로필이 담긴 JSON 파일이 <b>이용자의 기기로 다운로드</b>됩니다. 이 파일은 이용자가 직접 보관·이동·삭제하는 파일이며, 앱이 자동으로 어디론가 보내지 않습니다.</p>
+    <h3>성장 카드 이미지</h3>
+    <p>운동을 마친 뒤 "성장 카드 저장"을 선택하면 카드 이미지가 기기로 저장됩니다. 이미지에는 운동 요약과 아바타 그림이 담기며, 개인 식별 정보는 들어가지 않습니다. 이 이미지를 어디에 공유할지는 전적으로 이용자가 정합니다.</p>
+  </section>
+
+  <section id="s5">
+    <h2><span class="n">04</span>외부 전송</h2>
+    <p>앱은 운동 기록을 포함한 어떤 정보도 <b>외부 서버로 전송하지 않습니다.</b> 앱은 인터넷 연결 없이도 기록·성장·통계 기능이 동작하도록 만들어졌습니다.</p>
+    <ul>
+      <li>회원 서버, 클라우드 저장소, 데이터베이스를 운영하지 않습니다.</li>
+      <li>광고·분석·크래시 수집·소셜 로그인 SDK를 포함하지 않습니다.</li>
+      <li>이용자의 기록을 학습·통계 목적으로 수집하지 않습니다.</li>
+      <li>앱의 코치 문구와 루틴 추천은 기기 안의 규칙에 따라 만들어지며, 외부 AI 서비스로 기록을 보내지 않습니다.</li>
+    </ul>
+    <p>앱을 앱스토어에서 내려받고 업데이트하는 과정은 각 스토어(Google Play, App Store)의 정책을 따르며, 이는 앱이 아니라 스토어가 처리합니다.</p>
+  </section>
+
+  <section id="s6">
+    <h2><span class="n">05</span>제3자 제공 및 처리 위탁</h2>
+    <p>앱은 이용자의 개인정보를 제3자에게 제공하지 않으며, 처리 업무를 외부에 위탁하지 않습니다. 제공할 정보를 보유하고 있지 않습니다.</p>
+    <p>프로 패스(유료 체형·스킨)는 <b>아직 출시 전</b>이며, 현재 버전에서는 결제가 이루어지지 않습니다. 향후 유료 기능을 출시하여 결제가 필요해질 경우, 결제는 앱스토어의 인앱 결제 절차를 통해 처리되고 결제 정보는 스토어가 처리합니다. 그 시점에 이 방침을 갱신하고 앱과 스토어 등록 정보에 안내합니다.</p>
+  </section>
+
+  <section id="s7">
+    <h2><span class="n">06</span>앱이 요청하는 권한</h2>
+    <p>앱은 다음 권한을 <b>요청하지 않습니다.</b></p>
+    <ul>
+      <li>위치, 카메라, 마이크, 사진·파일 접근, 연락처, 전화, 문자</li>
+      <li>알림(현재 버전은 앱을 열었을 때 화면에서만 안내합니다)</li>
+    </ul>
+    <p>"기록 내보내기"와 "성장 카드 저장"은 이용자가 버튼을 누를 때 기기의 다운로드 기능을 이용하며, 이 과정에서 별도 권한을 요구하지 않습니다.</p>
+  </section>
+
+  <section id="s8">
+    <h2><span class="n">07</span>이용자의 권리와 데이터 관리</h2>
+    <p>기록은 이용자의 기기에 있으므로, 이용자가 직접 다음 방법으로 관리할 수 있습니다.</p>
+    <ul>
+      <li><b>열람</b> — 앱의 기록·성장 탭에서 저장된 운동 기록과 통계를 확인</li>
+      <li><b>수정·삭제</b> — 개별 기록을 열어 수정하거나 삭제</li>
+      <li><b>전체 삭제</b> — 설정의 "전체 삭제"로 모든 운동 기록과 XP 삭제</li>
+      <li><b>내보내기</b> — 설정의 "기록 내보내기"로 JSON 파일 저장</li>
+      <li><b>완전 삭제</b> — 앱을 삭제하면 기기에 저장된 기록도 함께 삭제</li>
+    </ul>
+    <p>앱은 서버에 보관하는 정보가 없으므로, 별도의 회원 탈퇴나 서버 데이터 삭제 요청 절차가 없습니다.</p>
+  </section>
+
+  <section id="s9">
+    <h2><span class="n">08</span>보관 기간과 파기</h2>
+    <p>기기에 저장된 정보는 이용자가 앱 안에서 삭제하거나 앱을 삭제할 때까지 보관됩니다. 앱은 보관 기간이 지나 자동으로 삭제하는 서버 데이터를 갖고 있지 않습니다.</p>
+    <p>이용자가 앱을 삭제하면 운영체제가 앱의 저장 공간을 정리하며, 이 과정에서 <code>localStorage</code>에 있던 기록도 함께 삭제됩니다. 다만 이용자가 직접 내려받은 백업 JSON 파일과 성장 카드 이미지는 이용자의 기기나 저장 위치에 남으므로, 필요하면 이용자가 직접 삭제해야 합니다.</p>
+  </section>
+
+  <section id="s10">
+    <h2><span class="n">09</span>아동의 개인정보</h2>
+    <p>앱은 만 14세 미만 아동을 주 대상으로 하지 않으며, 아동의 개인정보를 수집하지 않습니다. 애초에 개인정보를 수집하지 않으므로 아동이 사용하더라도 앱이 보관·전송하는 개인정보는 없습니다.</p>
+    <p>보호자께서 앱의 기록이 기기에 남는 것을 원하지 않으시면, 기기에서 앱을 삭제하거나 앱 설정에서 전체 삭제를 선택하시면 됩니다.</p>
+  </section>
+
+  <section id="s11">
+    <h2><span class="n">10</span>안전성 확보 조치</h2>
+    <ul>
+      <li>수집하는 개인정보가 없도록 설계하여, 유출될 서버 데이터를 두지 않았습니다.</li>
+      <li>앱은 외부로 데이터를 보내지 않으며, 결제·로그인 정보를 다루지 않습니다.</li>
+      <li>기기 자체의 잠금(비밀번호·생체 인증)과 백업 설정은 이용자가 관리합니다. 기기를 함께 쓰거나 분실한 경우 기기에 저장된 운동 기록이 보일 수 있습니다.</li>
+    </ul>
+  </section>
+
+  <section id="s12">
+    <h2><span class="n">11</span>방침의 변경</h2>
+    <p>앱 기능이 바뀌어 처리하는 정보가 달라지면(예: 계정 로그인 도입, 푸시 알림, 사진 일지, 유료 결제), 이 방침을 먼저 갱신하고 앱과 스토어 등록 정보에 안내합니다. 중요한 변경이 있을 때는 앱 화면 또는 스토어 업데이트 설명을 통해 알립니다.</p>
+    <p>변경된 방침은 이 페이지에 게시된 날부터 적용되며, 페이지 상단에 시행일과 버전을 표시합니다.</p>
+  </section>
+
+  <section id="s13">
+    <h2><span class="n">12</span>문의처</h2>
+    <p>이 방침이나 앱의 데이터 처리에 대해 궁금한 점이 있으시면 아래로 연락해 주세요.</p>
+    <div class="contact">
+      <span>개발자 · FitFuture 운영자</span>
+      <a href="mailto:5513242@naver.com">5513242@naver.com</a>
+    </div>
+  </section>
+
+  <footer>
+    <p><b>FitFuture</b> · 개인정보처리방침 v1.0 (앱 v1.0.0 기준)</p>
+    <p>시행일 2026년 12월 22일 · 최종 개정 2026년 12월 22일</p>
+  </footer>
+
+</div>
+</body>
+</html>
